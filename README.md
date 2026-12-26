@@ -31,7 +31,7 @@ An offline Android app that generates interactive UI components with an on-devic
 
 ### [Tai Android Skills](https://github.com/phuongtai2003/tai-android-skills)
 
-Eight Claude Code skills that take an Android feature from the first idea to tested code, and one more that runs them in one go. Each step ends in a file you can read, correct and approve.
+Nine Claude Code skills that take an Android feature from the first idea to code that is tested and checked for security problems, and one more that runs them in one go. Each step ends in a file you can read, correct and approve.
 
 `Claude Code` `Kotlin` `Shell`
 
